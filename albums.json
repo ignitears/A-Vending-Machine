@@ -1,0 +1,92 @@
+[
+  {
+    "ID": 0,
+    "NAME": "Hybrid Theory",
+    "AMOUNT": 30,
+    "COST": 19.99
+  },
+  {
+    "ID": 1,
+    "NAME": "Meteora",
+    "AMOUNT": 30,
+    "COST": 18.99
+  },
+  {
+    "ID": 2,
+    "NAME": "Reanimation",
+    "AMOUNT": 30,
+    "COST": 17.99
+  },
+  {
+    "ID": 3,
+    "NAME": "Minutes to Midnight",
+    "AMOUNT": 40,
+    "COST": 16.99
+  },
+  {
+    "ID": 4,
+    "NAME": "A Thousand Suns",
+    "AMOUNT": 499,
+    "COST": 15.99
+  },
+  {
+    "ID": 5,
+    "NAME": "Living Things",
+    "AMOUNT": 60,
+    "COST": 14.99
+  },
+  {
+    "ID": 6,
+    "NAME": "The Hunting Party",
+    "AMOUNT": 50,
+    "COST": 13.99
+  },
+  {
+    "ID": 7,
+    "NAME": "One More Light",
+    "AMOUNT": 56,
+    "COST": 12.99
+  },
+  {
+    "ID": 8,
+    "NAME": "New Divide",
+    "AMOUNT": 56,
+    "COST": 12.99
+  },
+  {
+    "ID": 9,
+    "NAME": "A Light That Never Comes",
+    "AMOUNT": 65,
+    "COST": 12.99
+  },
+  {
+    "ID": 10,
+    "NAME": "From Zero",
+    "AMOUNT": 66,
+    "COST": 19.99
+  },
+  {
+    "ID": 11,
+    "NAME": "Hybrid Theory (20th Anniversary Edition)",
+    "AMOUNT": 25,
+    "COST": 24.99
+  },
+  {
+    "ID": 12,
+    "NAME": "Meteora (20th Anniversary Edition)",
+    "AMOUNT": 66,
+    "COST": 24.99
+  },
+  {
+    "ID": 13,
+    "NAME": "QWERTY",
+    "AMOUNT": 83,
+    "COST": 11.99
+  },
+  {
+    "ID": 14,
+    "NAME": "Papercuts (Singles Collection 2000-2023)",
+    "AMOUNT": 65,
+    "COST": 21.99
+  }
+]
